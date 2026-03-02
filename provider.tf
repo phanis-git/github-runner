@@ -7,7 +7,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket = "devops-practice-github-actions"
+    bucket = "devops-phani-github-actions"
     key    = "github-runner"
     region = "us-east-1"
     use_lockfile = true

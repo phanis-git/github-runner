@@ -14,6 +14,6 @@ variable "zone_name" {
 
 variable "zone_id" {
   type        = string
-  default     = "Z0242709XHWMRVUKV1M5"
+  default     = "Z0336992WR8CE8Z1L7KG"
   description = "description"
 }
